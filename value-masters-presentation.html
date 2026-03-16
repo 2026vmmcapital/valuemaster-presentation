@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Value Masters Merchant Capital — The Opportunity Cycle 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Fraunces:ital,wght@0,300;0,700;1,300;1,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0a0a0f;
+    --paper: #f5f0e8;
+    --gold: #c9a84c;
+    --gold-pale: #e8d5a3;
+    --rust: #8b3a2a;
+    --slate: #2c3e50;
+    --mist: #e8e4dc;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 18px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content:'';
+    position:absolute; inset:0;
+    background:
+      repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(201,168,76,0.07) 80px),
+      repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(201,168,76,0.07) 80px);
+    pointer-events:none;
+  }
+  .hero-left {
+    background: var(--ink);
+    padding: 80px 60px;
+    display: flex; flex-direction: column; justify-content: center;
+    position: relative; overflow: hidden;
+    animation: fadeInUp 1s cubic-bezier(0.16,1,0.3,1) both;
+  }
+  .hero-left::after {
+    content:'V';
+    position:absolute;
+    font-family:'Fraunces',serif;
+    font-size:520px;
+    color:rgba(201,168,76,0.04);
+    top:-80px; right:-120px;
+    line-height:1; pointer-events:none;
+  }
+  .hero-right {
+    padding: 80px 60px;
+    display: flex; flex-direction: column; justify-content: center;
+    background: var(--paper);
+    animation: fadeInUp 1s cubic-bezier(0.16,1,0.3,1) 0.15s both;
+  }
+  .badge {
+    display:inline-block;
+    font-family:'DM Mono',monospace;
+    font-size:10px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold);
+    border:1px solid rgba(201,168,76,0.4);
+    padding:6px 14px; margin-bottom:40px; width:fit-content;
+  }
+  .hero-title {
+    font-family:'Fraunces',serif;
+    font-size:62px; font-weight:700;
+    color:var(--paper);
+    line-height:0.95; margin-bottom:8px; letter-spacing:-2px;
+  }
+  .hero-title em { font-style:italic; color:var(--gold); }
+  .hero-sub {
+    font-family:'DM Mono',monospace;
+    font-size:11px; color:rgba(245,240,232,0.45);
+    letter-spacing:2px; margin-top:24px; margin-bottom:60px;
+  }
+  .hero-metric { display:flex; gap:40px; margin-top:auto; }
+  .metric-item { border-top:1px solid rgba(201,168,76,0.3); padding-top:16px; }
+  .metric-num { font-family:'Fraunces',serif; font-size:42px; color:var(--gold); font-weight:300; line-height:1; }
+  .metric-label { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:2px; color:rgba(245,240,232,0.45); text-transform:uppercase; margin-top:4px; }
+  .chapter-label { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; color:var(--gold); text-transform:uppercase; margin-bottom:20px; }
+  .intro-text { font-size:21px; font-weight:300; color:var(--slate); line-height:1.85; margin-bottom:28px; }
+  .intro-text strong { font-weight:600; color:var(--ink); }
+
+  section {
+    padding: 100px 0;
+    opacity:0; transform:translateY(30px);
+    transition: all 0.8s cubic-bezier(0.16,1,0.3,1);
+  }
+  section.visible { opacity:1; transform:translateY(0); }
+  .container { max-width:1280px; margin:0 auto; padding:0 60px; }
+  .section-header { display:flex; align-items:baseline; gap:24px; margin-bottom:60px; }
+  .section-num { font-family:'DM Mono',monospace; font-size:11px; color:var(--gold); letter-spacing:2px; }
+  .section-title { font-family:'Fraunces',serif; font-size:48px; font-weight:300; letter-spacing:-1px; line-height:1; }
+  .section-title em { font-style:italic; color:var(--gold); }
+  .dark-section { background:var(--ink); color:var(--paper); }
+  .dark-section .section-title { color:var(--paper); }
+  .dark-section .section-title em { color:var(--gold); }
+
+  .cycle-intro { font-size:20px; font-weight:300; color:var(--slate); line-height:1.9; margin-bottom:48px; max-width:760px; }
+  .cycle-intro strong { font-weight:600; color:var(--ink); }
+
+  .cycle-chain {
+    font-family:'DM Mono',monospace;
+    font-size:13px; line-height:2.4; color:var(--slate);
+    margin-bottom:48px; padding:40px 48px;
+    border:1px solid rgba(10,10,15,0.12);
+    background:var(--mist);
+  }
+  .c-year { color:var(--ink); font-weight:500; }
+  .c-arrow { color:var(--gold); font-size:16px; margin:0 12px; }
+  .c-gap { color:var(--rust); }
+  .c-now { color:var(--gold); font-weight:500; }
+  .c-note { color:var(--slate); font-size:11px; }
+
+  .cycle-insight { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(10,10,15,0.12); border:1px solid rgba(10,10,15,0.12); margin-bottom:48px; }
+  .insight-card { padding:40px 36px; background:var(--paper); }
+  .insight-card.dark { background:var(--ink); }
+  .insight-num { font-family:'Fraunces',serif; font-size:72px; font-weight:700; line-height:0.9; color:var(--gold); margin-bottom:16px; letter-spacing:-2px; }
+  .insight-label { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:3px; text-transform:uppercase; color:rgba(10,10,15,0.4); margin-bottom:16px; }
+  .insight-card.dark .insight-label { color:rgba(245,240,232,0.4); }
+  .insight-text { font-size:16px; line-height:1.7; color:var(--slate); }
+  .insight-card.dark .insight-text { color:rgba(245,240,232,0.7); }
+
+  .cycle-conclusion { border-left:3px solid var(--gold); padding:28px 36px; background:rgba(201,168,76,0.04); font-size:20px; font-style:italic; color:var(--slate); line-height:1.75; }
+  .cycle-conclusion strong { font-weight:600; font-style:normal; color:var(--ink); }
+
+  .story-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(10,10,15,0.12); border:1px solid rgba(10,10,15,0.12); margin-bottom:48px; }
+  .story-card { padding:48px 40px; background:var(--paper); }
+  .story-card.dark { background:var(--ink); }
+  .story-location { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; color:var(--gold); text-transform:uppercase; margin-bottom:20px; padding-bottom:16px; border-bottom:1px solid rgba(201,168,76,0.3); }
+  .story-year { font-family:'Fraunces',serif; font-size:90px; font-weight:700; line-height:0.85; letter-spacing:-3px; color:rgba(201,168,76,0.12); margin-bottom:20px; }
+  .story-text { font-size:16px; line-height:1.8; color:var(--slate); }
+  .story-card.dark .story-text { color:rgba(245,240,232,0.75); }
+  .story-quote { margin-top:24px; padding:18px 22px; border-left:3px solid var(--gold); background:rgba(201,168,76,0.07); font-style:italic; font-size:17px; color:var(--ink); line-height:1.65; }
+  .story-card.dark .story-quote { color:var(--gold-pale); background:rgba(201,168,76,0.05); }
+
+  .insight-banner { background:var(--ink); padding:48px 60px; display:grid; grid-template-columns:80px 1fr; gap:40px; align-items:center; border:1px solid rgba(201,168,76,0.2); }
+  .insight-banner-pct { font-family:'Fraunces',serif; font-size:72px; font-weight:700; color:var(--gold); line-height:1; letter-spacing:-2px; }
+  .insight-banner-text { font-size:21px; color:rgba(245,240,232,0.85); line-height:1.6; font-weight:300; }
+  .insight-banner-text strong { color:var(--gold); font-weight:600; }
+
+  .cat-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:rgba(10,10,15,0.12); border:1px solid rgba(10,10,15,0.12); margin-bottom:48px; }
+  .cat-card { padding:48px 36px; background:var(--paper); transition:background 0.3s; }
+  .cat-card:hover { background:var(--ink); }
+  .cat-icon { font-size:40px; margin-bottom:20px; display:block; }
+  .cat-nick { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+  .cat-name { font-family:'Fraunces',serif; font-size:28px; font-weight:600; margin-bottom:16px; line-height:1.1; }
+  .cat-card:hover .cat-name { color:var(--paper); }
+  .cat-desc { font-size:15px; color:var(--slate); line-height:1.7; }
+  .cat-card:hover .cat-desc { color:rgba(245,240,232,0.65); }
+  .cat-status { margin-top:20px; padding:10px 16px; background:rgba(201,168,76,0.08); border-left:2px solid var(--gold); font-family:'DM Mono',monospace; font-size:11px; letter-spacing:1px; color:var(--rust); }
+  .cat-card:hover .cat-status { background:rgba(201,168,76,0.1); color:var(--gold); }
+
+  .compare-grid { display:grid; grid-template-columns:1fr auto 1fr; gap:0; border:1px solid rgba(10,10,15,0.12); overflow:hidden; }
+  .compare-col { padding:48px 40px; }
+  .compare-col.usa { background:var(--ink); color:var(--paper); }
+  .compare-col.turkey { background:var(--mist); }
+  .compare-divider { width:1px; background:linear-gradient(to bottom, transparent, var(--gold) 30%, var(--gold) 70%, transparent); display:flex; align-items:center; justify-content:center; }
+  .vs-badge { background:var(--gold); color:var(--ink); font-family:'DM Mono',monospace; font-size:11px; font-weight:500; padding:8px 6px; writing-mode:vertical-rl; letter-spacing:3px; }
+  .compare-flag { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; text-transform:uppercase; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid; }
+  .compare-col.usa .compare-flag { color:var(--gold); border-color:rgba(201,168,76,0.3); }
+  .compare-col.turkey .compare-flag { color:var(--rust); border-color:rgba(139,58,42,0.3); }
+  .compare-list { list-style:none; }
+  .compare-list li { padding:14px 0; border-bottom:1px solid; font-size:15px; display:flex; align-items:flex-start; gap:12px; line-height:1.5; }
+  .compare-col.usa .compare-list li { border-color:rgba(245,240,232,0.1); color:rgba(245,240,232,0.85); }
+  .compare-col.usa .compare-list li::before { content:'+'; color:var(--gold); font-family:'DM Mono',monospace; font-size:14px; flex-shrink:0; }
+  .compare-col.turkey .compare-list li { border-color:rgba(10,10,15,0.08); color:var(--slate); }
+  .compare-col.turkey .compare-list li::before { content:'—'; color:var(--rust); font-family:'DM Mono',monospace; font-size:12px; flex-shrink:0; }
+  .compare-highlight { margin-top:28px; padding:18px 22px; border-left:3px solid var(--gold); background:rgba(201,168,76,0.08); font-size:15px; font-style:italic; line-height:1.6; }
+  .compare-col.turkey .compare-highlight { border-left-color:var(--rust); background:rgba(139,58,42,0.06); }
+
+  .pipeline { display:grid; grid-template-columns:repeat(4,1fr); position:relative; }
+  .pipeline::before { content:''; position:absolute; top:52px; left:12.5%; right:12.5%; height:1px; background:linear-gradient(to right, var(--gold), rgba(201,168,76,0.2), var(--gold), rgba(201,168,76,0.2), var(--gold)); }
+  .pipeline-step { padding:32px 24px; text-align:center; position:relative; }
+  .step-circle { width:64px; height:64px; border-radius:50%; background:var(--ink); border:2px solid var(--gold); display:flex; align-items:center; justify-content:center; margin:0 auto 24px; position:relative; z-index:1; transition:all 0.3s ease; }
+  .pipeline-step:hover .step-circle { transform:scale(1.1); background:var(--gold); }
+  .step-circle span { font-family:'DM Mono',monospace; font-size:13px; color:var(--gold); font-weight:500; }
+  .pipeline-step:hover .step-circle span { color:var(--ink); }
+  .step-tag { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:2px; color:var(--gold); text-transform:uppercase; margin-bottom:8px; }
+  .step-name { font-family:'Fraunces',serif; font-size:22px; font-weight:600; margin-bottom:12px; line-height:1.2; color:var(--paper); }
+  .step-desc { font-size:14px; color:rgba(245,240,232,0.6); line-height:1.6; }
+
+  .multiple-visual { display:grid; grid-template-columns:1fr 80px 1fr; align-items:center; gap:0; margin-bottom:40px; }
+  .multiple-card { padding:48px 40px; border:1px solid rgba(10,10,15,0.12); text-align:center; }
+  .multiple-card.tr { background:var(--mist); }
+  .multiple-card.us { background:var(--ink); color:var(--paper); }
+  .mult-country { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; text-transform:uppercase; margin-bottom:16px; color:var(--gold); }
+  .mult-label { font-size:14px; opacity:0.6; margin-bottom:8px; }
+  .mult-range { font-family:'Fraunces',serif; font-size:80px; font-weight:700; line-height:0.9; letter-spacing:-3px; margin-bottom:8px; }
+  .multiple-card.tr .mult-range { color:var(--rust); }
+  .multiple-card.us .mult-range { color:var(--gold); }
+  .mult-unit { font-family:'DM Mono',monospace; font-size:11px; letter-spacing:2px; opacity:0.5; }
+  .arrow-box { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; }
+  .arrow-sym { font-size:28px; color:var(--gold); }
+  .arrow-label { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:1px; color:var(--gold); text-align:center; text-transform:uppercase; }
+
+  .ebitda-example { background:var(--ink); color:var(--paper); padding:48px 60px; display:grid; grid-template-columns:1fr 1px 1fr; gap:48px; align-items:center; border:1px solid rgba(201,168,76,0.2); margin-bottom:40px; }
+  .ebitda-col { text-align:center; }
+  .ebitda-label { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:3px; color:rgba(245,240,232,0.4); text-transform:uppercase; margin-bottom:16px; }
+  .ebitda-val { font-family:'Fraunces',serif; font-size:52px; font-weight:700; line-height:1; letter-spacing:-2px; }
+  .ebitda-col.before .ebitda-val { color:rgba(245,240,232,0.5); }
+  .ebitda-col.after .ebitda-val { color:var(--gold); }
+  .ebitda-divider { width:1px; height:100%; background:rgba(201,168,76,0.2); }
+  .ebitda-sub { font-size:13px; color:rgba(245,240,232,0.45); margin-top:8px; }
+
+  .biz-compare { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(10,10,15,0.12); border:1px solid rgba(10,10,15,0.12); margin-bottom:40px; }
+  .biz-col { padding:48px 40px; }
+  .biz-col.old { background:var(--mist); }
+  .biz-col.new { background:var(--ink); }
+  .biz-header { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; text-transform:uppercase; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid; }
+  .biz-col.old .biz-header { color:var(--rust); border-color:rgba(139,58,42,0.3); }
+  .biz-col.new .biz-header { color:var(--gold); border-color:rgba(201,168,76,0.3); }
+  .biz-list { list-style:none; }
+  .biz-list li { padding:14px 0; border-bottom:1px solid; font-size:15px; display:flex; gap:12px; line-height:1.5; }
+  .biz-col.old .biz-list li { border-color:rgba(10,10,15,0.08); color:var(--slate); }
+  .biz-col.old .biz-list li .marker { color:var(--rust); font-family:'DM Mono',monospace; flex-shrink:0; }
+  .biz-col.new .biz-list li { border-color:rgba(245,240,232,0.1); color:rgba(245,240,232,0.85); }
+  .biz-col.new .biz-list li .marker { color:var(--gold); font-family:'DM Mono',monospace; flex-shrink:0; }
+
+  .capital-structure { display:grid; grid-template-columns:1fr 60px 1fr 60px 1fr; align-items:center; gap:0; border:1px solid rgba(10,10,15,0.12); margin-bottom:40px; }
+  .cap-box { padding:40px 32px; text-align:center; }
+  .cap-box.tr { background:var(--mist); }
+  .cap-box.mc { background:var(--ink); }
+  .cap-box.out { background:var(--gold); }
+  .cap-label { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:2px; text-transform:uppercase; margin-bottom:16px; }
+  .cap-box.tr .cap-label { color:var(--rust); }
+  .cap-box.mc .cap-label { color:var(--gold); }
+  .cap-box.out .cap-label { color:rgba(10,10,15,0.6); }
+  .cap-title { font-family:'Fraunces',serif; font-size:38px; font-weight:700; line-height:1; margin-bottom:8px; }
+  .cap-box.tr .cap-title { color:var(--ink); }
+  .cap-box.mc .cap-title { color:var(--gold); }
+  .cap-box.out .cap-title { color:var(--ink); }
+  .cap-sub { font-family:'DM Mono',monospace; font-size:11px; letter-spacing:1px; opacity:0.5; }
+  .cap-note { margin-top:20px; padding:14px 16px; font-size:13px; line-height:1.5; text-align:left; }
+  .cap-box.tr .cap-note { background:rgba(139,58,42,0.06); border-left:2px solid var(--rust); color:var(--slate); }
+  .cap-box.mc .cap-note { background:rgba(201,168,76,0.08); border-left:2px solid var(--gold); color:rgba(245,240,232,0.7); }
+  .cap-box.out .cap-note { background:rgba(10,10,15,0.08); border-left:2px solid rgba(10,10,15,0.3); color:var(--ink); }
+  .cap-operator { display:flex; align-items:center; justify-content:center; background:var(--paper); height:100%; font-size:24px; color:var(--gold); }
+
+  .equity-strip { background:var(--ink); border:1px solid rgba(201,168,76,0.2); padding:60px; margin-bottom:40px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:40px; }
+  .equity-item { border-top:2px solid rgba(201,168,76,0.3); padding-top:24px; }
+  .equity-num { font-family:'Fraunces',serif; font-size:52px; font-weight:700; color:var(--gold); line-height:1; margin-bottom:12px; }
+  .equity-num.white { color:rgba(245,240,232,0.9); }
+  .equity-tag { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:2px; color:rgba(245,240,232,0.4); text-transform:uppercase; margin-bottom:12px; }
+  .equity-desc { font-size:15px; color:rgba(245,240,232,0.65); line-height:1.6; }
+
+  .quote-block { border-left:3px solid var(--gold); padding:24px 32px; background:rgba(201,168,76,0.04); margin:40px 0; font-size:20px; font-style:italic; color:var(--slate); line-height:1.7; }
+  .ornamental-divider { text-align:center; padding:20px 0; font-family:'DM Mono',monospace; font-size:10px; letter-spacing:8px; color:rgba(201,168,76,0.4); }
+
+  .cta-section { background:var(--ink); padding:120px 60px; text-align:center; position:relative; overflow:hidden; }
+  .cta-section::before { content:'2026'; position:absolute; font-family:'Fraunces',serif; font-size:400px; font-weight:700; color:rgba(201,168,76,0.04); top:50%; left:50%; transform:translate(-50%,-50%); pointer-events:none; letter-spacing:-20px; }
+  .cta-label { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:4px; text-transform:uppercase; color:var(--gold); margin-bottom:32px; }
+  .cta-title { font-family:'Fraunces',serif; font-size:72px; font-weight:700; color:var(--paper); line-height:0.95; margin-bottom:24px; letter-spacing:-2px; position:relative; z-index:1; }
+  .cta-title em { color:var(--gold); font-style:italic; }
+  .cta-text { font-size:22px; font-weight:300; color:rgba(245,240,232,0.65); max-width:600px; margin:0 auto 48px; line-height:1.7; position:relative; z-index:1; }
+  .cta-contact { display:inline-block; font-family:'DM Mono',monospace; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--ink); background:var(--gold); padding:18px 48px; text-decoration:none; position:relative; z-index:1; transition:all 0.3s; }
+  .cta-contact:hover { background:var(--gold-pale); transform:translateY(-2px); }
+
+  .footer-stripe { background:var(--ink); padding:60px; display:flex; align-items:center; justify-content:space-between; gap:40px; border-top:1px solid rgba(201,168,76,0.15); }
+  .footer-brand { font-family:'Fraunces',serif; font-size:32px; color:var(--paper); font-weight:700; letter-spacing:-1px; }
+  .footer-brand em { color:var(--gold); font-style:italic; }
+  .footer-tagline { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; color:rgba(245,240,232,0.35); text-transform:uppercase; margin-top:6px; }
+  .footer-metrics { display:flex; gap:48px; }
+  .footer-metric-item { border-left:2px solid rgba(201,168,76,0.3); padding-left:20px; }
+  .footer-metric-num { font-family:'Fraunces',serif; font-size:36px; color:var(--gold); font-weight:300; line-height:1; }
+  .footer-metric-label { font-family:'DM Mono',monospace; font-size:9px; color:rgba(245,240,232,0.4); letter-spacing:2px; text-transform:uppercase; margin-top:4px; }
+
+  @keyframes fadeInUp { from { opacity:0; transform:translateY(40px); } to { opacity:1; transform:translateY(0); } }
+
+  @media (max-width:960px) {
+    .hero { grid-template-columns:1fr; }
+    .hero-left, .hero-right { padding:60px 32px; }
+    .hero-title { font-size:48px; }
+    .container { padding:0 32px; }
+    .story-grid, .cycle-insight, .cat-grid, .biz-compare { grid-template-columns:1fr; }
+    .compare-grid { grid-template-columns:1fr; }
+    .compare-divider { display:none; }
+    .pipeline { grid-template-columns:1fr 1fr; }
+    .pipeline::before { display:none; }
+    .multiple-visual { grid-template-columns:1fr; }
+    .capital-structure { grid-template-columns:1fr; }
+    .cap-operator { padding:12px; height:auto; }
+    .equity-strip { grid-template-columns:1fr; }
+    .ebitda-example { grid-template-columns:1fr; gap:24px; padding:32px; }
+    .ebitda-divider { display:none; }
+    .footer-stripe { flex-direction:column; align-items:flex-start; }
+    .cta-title { font-size:48px; }
+    .insight-banner { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="badge">Value Masters Merchant Capital — 2026</div>
+    <h1 class="hero-title"><em>The</em><br>Opportunity<br>Cycle</h1>
+    <p class="hero-sub">TR → US / HK / SGX · ACQUISITION · IPO · CAPITAL MARKETS</p>
+    <div class="hero-metric">
+      <div class="metric-item"><div class="metric-num">5×</div><div class="metric-label">TR Multiple</div></div>
+      <div class="metric-item"><div class="metric-num">10×</div><div class="metric-label">US Multiple</div></div>
+      <div class="metric-item"><div class="metric-num">2×</div><div class="metric-label">Leverage Delta</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="chapter-label">// The Window Is Open</div>
+    <p class="intro-text">
+      Global opportunity cycles are <strong>accelerating</strong> — what once took 26 years now takes 5.
+      Turkey sits at the epicenter of the current shift.
+    </p>
+    <p class="intro-text">
+      World-class industrialists who have <strong>outgrown their market</strong>, state assets frozen in place,
+      and capital quietly seeking the exit. The window is open. It will not stay open long.
+    </p>
+    <div class="ornamental-divider">· · · · · · ·</div>
+  </div>
+</div>
+
+<!-- 01: THE CYCLE -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">The Opportunity <em>Cycle</em></h2>
+    </div>
+    <p class="cycle-intro">Look at history. The intervals between global tectonic shifts are <strong>getting shorter</strong>. Windows open more frequently — but they close faster too.</p>
+    <div class="cycle-chain">
+      <div><span class="c-year">1945 → 1971</span>&nbsp;&nbsp;<span class="c-note">Bretton Woods to Nixon Shock — the dollar's gold peg severed</span><span class="c-arrow">→</span><span class="c-gap">26 years</span></div>
+      <div><span class="c-year">1971 → 1989</span>&nbsp;&nbsp;<span class="c-note">Cold War ends — Soviet collapse, mass privatizations</span><span class="c-arrow">→</span><span class="c-gap">18 years</span></div>
+      <div><span class="c-year">1989 → 2001</span>&nbsp;&nbsp;<span class="c-note">9/11 + China enters WTO — global supply chains rewritten</span><span class="c-arrow">→</span><span class="c-gap">12 years</span></div>
+      <div><span class="c-year">2001 → 2008 → 2020</span>&nbsp;&nbsp;<span class="c-note">Two crises back to back — financial collapse, then COVID blow</span><span class="c-arrow">→</span><span class="c-gap">7–12 years</span></div>
+      <div style="margin-top:8px; padding-top:16px; border-top:1px solid rgba(201,168,76,0.3);"><span class="c-now">2020 → 2025–26</span>&nbsp;&nbsp;<span class="c-note">Trump tariffs + geopolitical realignment</span><span class="c-arrow">→</span><span style="color:var(--gold); font-weight:500;">5 years ← NOW</span></div>
+    </div>
+    <div class="cycle-insight">
+      <div class="insight-card">
+        <div class="insight-num">26→5</div>
+        <div class="insight-label">Years Between Shifts</div>
+        <p class="insight-text">Each cycle is shorter than the last. Capitalism is accelerating. The question is no longer <em>whether</em> a window will open — it's whether you're positioned when it does.</p>
+      </div>
+      <div class="insight-card dark">
+        <div class="insight-num">Once</div>
+        <div class="insight-label">Per Generation — Or Never</div>
+        <p class="insight-text">Those who miss the window don't wait for the next one in 5 years. They wait another generation — because they're still recovering from missing the last one.</p>
+      </div>
+    </div>
+    <div class="cycle-conclusion">Wars, sanctions, legal violations, geopolitical crises — <strong>90% economic, 10% political theatre.</strong> Every crisis is, at its core, a redistribution of value. The only question is: which side of the redistribution are you on?</div>
+  </div>
+</section>
+
+<!-- 02: THE STORY -->
+<section style="background:var(--mist);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Two <em>Moments</em> That Changed Everything</h2>
+    </div>
+    <div class="story-grid">
+      <div class="story-card">
+        <div class="story-location">🇮🇷 Tehran · 2009</div>
+        <div class="story-year">2009</div>
+        <p class="story-text">Obama and Ahmadinejad were exchanging threats on the world stage. I checked into the International Hotel — the only place foreigners stayed.<br><br>99% of the guests were American businessmen. Their president was threatening Iran's president. Their citizens were already there, quietly looking for opportunity.</p>
+      </div>
+      <div class="story-card dark">
+        <div class="story-location">🇮🇹 Milan · 2011</div>
+        <div class="story-year">2011</div>
+        <p class="story-text">My Italian partner Flavio asked for two days off. He was flying to Tripoli. Gaddafi was cornered — NATO was closing in. I stared at him, speechless.</p>
+        <div class="story-quote">"Come on my friend — it's opportunity period, just appear now."</div>
+      </div>
+    </div>
+    <div class="insight-banner">
+      <div class="insight-banner-pct">90%</div>
+      <p class="insight-banner-text">Years passed. Experiences accumulated. Today I understand: Wars, crises, sanctions, legal violations — <strong>90% economic, 10% political theatre.</strong> The Americans in Tehran knew this. Flavio knew this. Now you know this.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03: THE ORIGIN -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Why <em>Now</em> — The Origin</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(10,10,15,0.12); border:1px solid rgba(10,10,15,0.12); margin-bottom:48px;">
+      <div style="padding:48px 40px; background:var(--paper);">
+        <div style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; color:var(--rust); text-transform:uppercase; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid rgba(139,58,42,0.3);">2004–2006 · The Missed Window</div>
+        <p style="font-size:16px; color:var(--slate); line-height:1.8;">I brought an opportunity from the US to Turkey. Presented it. Watched it get passed over — by those who were too comfortable, too cautious, too certain that what they had was enough.<br><br>They were wrong. The window closed. And they knew it.</p>
+      </div>
+      <div style="padding:48px 40px; background:var(--ink);">
+        <div style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; color:var(--gold); text-transform:uppercase; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid rgba(201,168,76,0.3);">Christmas 2025 · The Return</div>
+        <p style="font-size:16px; color:rgba(245,240,232,0.75); line-height:1.8;">Those who squandered the 2004–2006 opportunity — their successors came to me. Three Erdoğan oligarchs. Looking to move assets abroad. Relocate. Start over.<br><br>Like a bear waking from hibernation, I was ready. <strong style="color:var(--gold);">Value Masters Merchant Capital</strong> — platform and team assembled.</p>
+      </div>
+    </div>
+    <div class="quote-block">"Those who squandered the 2004–2006 opportunity are now at my door. In 2026, I am no longer bringing the opportunity to them — <em>they are bringing themselves to the opportunity.</em>"</div>
+  </div>
+</section>
+
+<!-- 04: 3 CATEGORIES -->
+<section style="background:var(--mist);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Three <em>Categories</em> of Opportunity</h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <span class="cat-icon">🐼</span>
+        <div class="cat-nick">Panda</div>
+        <div class="cat-name">State Assets</div>
+        <p class="cat-desc">Government-linked entities and state-adjacent capital. Significant in scale, frozen in structure. Looking for legitimacy, mobility, and international repositioning.</p>
+        <div class="cat-status">STATUS: Bewildered &amp; Immobile</div>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">🐑</span>
+        <div class="cat-nick">White Sheep</div>
+        <div class="cat-name">World-Class Industrialists</div>
+        <p class="cat-desc">Secular, clean, untouched by political entanglement. Exporting to 50–100 countries. World-class operators who have simply outgrown Turkey's financial infrastructure.</p>
+        <div class="cat-status">STATUS: Turkey Can't Contain Them</div>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">🐑</span>
+        <div class="cat-nick">Black Sheep</div>
+        <div class="cat-name">Oligarch Capital</div>
+        <p class="cat-desc">Erdoğan's inner circle. Turkey's kleptocratic capital base. Seeking safe harbor, international legitimacy, and a structured exit before the political tide turns.</p>
+        <div class="cat-status">STATUS: Quietly Seeking Exit</div>
+      </div>
+    </div>
+    <div class="insight-banner" style="margin-top:0;">
+      <div style="font-family:'Fraunces',serif; font-size:60px; font-weight:700; color:var(--gold); line-height:1;">3</div>
+      <p class="insight-banner-text">All three categories. All three in the same bewilderment. All three looking at the same window — <strong>which is open right now.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- 05: MARKET COMPARISON -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Market <em>Comparison</em></h2>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-col usa">
+        <div class="compare-flag">🇺🇸 — US Market</div>
+        <ul class="compare-list">
+          <li>Multi-layered financing instruments (debt, equity, hybrid)</li>
+          <li>Deep and accessible private equity &amp; venture capital ecosystem</li>
+          <li>Government-backed credit programs (SBA, SBIC) active and available</li>
+          <li>IPO pipeline open — demand-independent planning</li>
+          <li>8–12× EBITDA valuation standard</li>
+          <li>Abundance of advisors, board members, strategic investors</li>
+          <li>Fast, low-cost company formation and operating licenses</li>
+        </ul>
+        <div class="compare-highlight">"For a strong project, the US market offers everything: funding, advising, value, leverage — whatever you need."</div>
+      </div>
+      <div class="compare-divider"><div class="vs-badge">VS</div></div>
+      <div class="compare-col turkey">
+        <div class="compare-flag">🇹🇷 — Turkey Market</div>
+        <ul class="compare-list">
+          <li>Market on exhaust — organic growth export-dependent and fragile</li>
+          <li>Export success partly accidental: China's stumble created advantage, not permanence</li>
+          <li>Good companies believe their own myth; international scaling remains limited</li>
+          <li>SPK annual IPO cap limits supply — companies queue for access</li>
+          <li>4–5× (max 6–7×) EBITDA multiple; valuation ceiling is low</li>
+          <li>IPO allocations shrink to small slices ($5–10M per company)</li>
+          <li>Companies that have outgrown Turkey cannot get properly valued here</li>
+        </ul>
+        <div class="compare-highlight">"Proven companies suffer the Turkey discount. Limited financing. A clogged IPO channel. A ceiling where there should be sky."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06: VALUE CHAIN -->
+<section class="dark-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <h2 class="section-title">The Value Chain — <em>4 Phases</em></h2>
+    </div>
+    <div class="pipeline">
+      <div class="pipeline-step">
+        <div class="step-circle"><span>01</span></div>
+        <div class="step-tag">Origination</div>
+        <div class="step-name">Target Selection</div>
+        <p class="step-desc">Identify the proven, EBITDA-positive Turkish firm that has outgrown its market. Screen against template criteria. Confirm fit.</p>
+      </div>
+      <div class="pipeline-step">
+        <div class="step-circle"><span>02</span></div>
+        <div class="step-tag">Acquisition</div>
+        <div class="step-name">Cross-Border Merger</div>
+        <p class="step-desc">Merge the Turkish target with a compatible US entity via reverse merger. Turkish assets preserved. "Made in America" identity established.</p>
+      </div>
+      <div class="pipeline-step">
+        <div class="step-circle"><span>03</span></div>
+        <div class="step-tag">Post-Merger</div>
+        <div class="step-name">Integration &amp; Market Entry</div>
+        <p class="step-desc">US market adaptation: team build-out, operational infrastructure, customer acquisition. Merchant Capital post-merger protocols activated.</p>
+      </div>
+      <div class="pipeline-step">
+        <div class="step-circle"><span>04</span></div>
+        <div class="step-tag">Exit / IPO</div>
+        <div class="step-name">US Listing</div>
+        <p class="step-desc">Now an American company — listed on a US exchange at 8–12× EBITDA. 2× the value realization achievable in Turkey. The arbitrage is realized.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07: MULTIPLE ARBITRAGE -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">07</span>
+      <h2 class="section-title">Multiple <em>Arbitrage</em></h2>
+    </div>
+    <div class="multiple-visual">
+      <div class="multiple-card tr">
+        <div class="mult-country">🇹🇷 Turkey</div>
+        <div class="mult-label">EBITDA Multiple</div>
+        <div class="mult-range">4–6×</div>
+        <div class="mult-unit">avg. 5× / max. 7×</div>
+      </div>
+      <div class="arrow-box">
+        <div class="arrow-sym">→</div>
+        <div class="arrow-label">Cross-<br>Border</div>
+      </div>
+      <div class="multiple-card us">
+        <div class="mult-country">🇺🇸 United States</div>
+        <div class="mult-label">EBITDA Multiple</div>
+        <div class="mult-range">8–12×</div>
+        <div class="mult-unit">avg. 10× / market standard</div>
+      </div>
+    </div>
+    <div class="ebitda-example">
+      <div class="ebitda-col before">
+        <div class="ebitda-label">Turkey Valuation<br>EBITDA $5M × 5×</div>
+        <div class="ebitda-val">$25M</div>
+        <div class="ebitda-sub">IPO ceiling on TR exchange</div>
+      </div>
+      <div class="ebitda-divider"></div>
+      <div class="ebitda-col after">
+        <div class="ebitda-label">US Valuation<br>EBITDA $5M × 10×</div>
+        <div class="ebitda-val">$50M</div>
+        <div class="ebitda-sub">Same asset — US exchange<br><span style="color:var(--gold); font-weight:600;">+$25M natural leverage</span></div>
+      </div>
+    </div>
+    <div class="quote-block">"This is structural leverage — not speculation. The same asset, the same cash flows, the same team. Simply repositioned on the right side of the right exchange. <em>That delta is the model.</em>"</div>
+  </div>
+</section>
+
+<!-- 08: BUSINESS MODEL -->
+<section style="background:var(--mist);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-num">08</span>
+      <h2 class="section-title">The Model — <em>Merchant-Style</em></h2>
+    </div>
+    <div class="biz-compare">
+      <div class="biz-col old">
+        <div class="biz-header">⬛ Traditional Model — Blue Chip Advisors</div>
+        <ul class="biz-list">
+          <li><span class="marker">—</span> $50K–$100K+ upfront retainer — success independent</li>
+          <li><span class="marker">—</span> JP Morgan, Goldman: big name, partial responsibility</li>
+          <li><span class="marker">—</span> If it fails: "sorry" — risk stays with the client</li>
+          <li><span class="marker">—</span> Failed projects never disclosed; only wins go public</li>
+          <li><span class="marker">—</span> Generalist structure: specialists quietly outsourced</li>
+          <li><span class="marker">—</span> No funding provided — advisory fee only</li>
+        </ul>
+      </div>
+      <div class="biz-col new">
+        <div class="biz-header">✦ Value Masters Merchant Capital Model</div>
+        <ul class="biz-list">
+          <li><span class="marker">+</span> Zero upfront retainer — expenses refunded from success</li>
+          <li><span class="marker">+</span> Named specialist third-party firms — fully transparent</li>
+          <li><span class="marker">+</span> Risk sharing: we burn our hands together — if it fails, we lose too</li>
+          <li><span class="marker">+</span> Turkish firm continues daily operations — process runs in background</li>
+          <li><span class="marker">+</span> We bring funding: for every $1 the Turkish firm contributes, we bring 10×</li>
+          <li><span class="marker">+</span> Compensation: only <strong style="color:var(--gold);">20% Sweat Equity</strong> — only on success</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:3px; color:var(--gold); text-transform:uppercase; margin-bottom:32px;">// Capital Structure — Who Brings What</div>
+    <div class="capital-structure">
+      <div class="cap-box tr">
+        <div class="cap-label">Turkish Firm</div>
+        <div class="cap-title">Asset</div>
+        <div class="cap-sub">In-Kind Capital</div>
+        <div class="cap-note">Operational assets, EBITDA, brand, client base — zero cash out of pocket</div>
+      </div>
+      <div class="cap-operator">+</div>
+      <div class="cap-box mc">
+        <div class="cap-label">Merchant Capital</div>
+        <div class="cap-title">Fund</div>
+        <div class="cap-sub">Expenses + Financing</div>
+        <div class="cap-note">Legal, advisory, due diligence, structuring costs + full process financing</div>
+      </div>
+      <div class="cap-operator">=</div>
+      <div class="cap-box out">
+        <div class="cap-label">Joint Output</div>
+        <div class="cap-title">US IPO</div>
+        <div class="cap-sub">8–12× Multiple</div>
+        <div class="cap-note">Turkish firm takes 80% equity. Merchant Capital takes 20% sweat equity. All costs refunded from proceeds.</div>
+      </div>
+    </div>
+
+    <div class="equity-strip">
+      <div class="equity-item">
+        <div class="equity-num">20%</div>
+        <div class="equity-tag">Sweat Equity</div>
+        <p class="equity-desc">Merchant Capital's total compensation for the entire process. No retainer, no hourly fees — only a share of success.</p>
+      </div>
+      <div class="equity-item">
+        <div class="equity-num white">100%</div>
+        <div class="equity-tag">Expense Refund</div>
+        <p class="equity-desc">All costs incurred during the process (legal, due diligence, structuring) are refunded to the Turkish firm from the IPO proceeds.</p>
+      </div>
+      <div class="equity-item">
+        <div class="equity-num">Skin</div>
+        <div class="equity-tag">In The Game</div>
+        <p class="equity-desc">Merchant Capital puts its own capital at risk. If the project fails, we lose too. This is the commitment traditional advisors never make.</p>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <strong>Example scenario:</strong> Turkish firm contributes $2M in assets. Merchant Capital brings $20M in funding and takes on the risk. IPO closes at $50M valuation. Turkish firm recovers all costs and captures 80% — $40M+ in value. Merchant Capital earns 20% sweat equity — $10M+. <em>Both win. Or neither does.</em>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="cta-label">// The Opportunity Cycle Is Now</div>
+  <h2 class="cta-title">This Year<br>Is <em>Our</em> Year.</h2>
+  <p class="cta-text">The window is open. It will not stay open long. We are looking for the right partners — now.</p>
+  <a href="mailto:info@valuemasters.us" class="cta-contact">Get In Touch → info@valuemasters.us</a>
+</div>
+
+<!-- FOOTER -->
+<div class="footer-stripe">
+  <div>
+    <div class="footer-brand"><em>Value Masters</em> Merchant Capital</div>
+    <div class="footer-tagline">Cross-Border Acquisition &amp; IPO Framework — TR → US / HK / SGX</div>
+  </div>
+  <div class="footer-metrics">
+    <div class="footer-metric-item"><div class="footer-metric-num">4 Phases</div><div class="footer-metric-label">Value Chain</div></div>
+    <div class="footer-metric-item"><div class="footer-metric-num">2×</div><div class="footer-metric-label">Multiple Advantage</div></div>
+    <div class="footer-metric-item"><div class="footer-metric-num">20%</div><div class="footer-metric-label">Sweat Equity Only</div></div>
+  </div>
+</div>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('section').forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
